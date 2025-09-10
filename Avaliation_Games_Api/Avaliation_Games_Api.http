@@ -1,0 +1,6 @@
+@Avaliation_Games_Api_HostAddress = http://localhost:5133
+
+GET {{Avaliation_Games_Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
